@@ -2,14 +2,14 @@
 
 This is a simple Unity project designed to provide a clean starting point to continue developing Roll-A-Ball in the Week 3 lab. This project is has completed roll-a-ball code and packages and prefabs for XR development.
 
-**Unity Version:** 2022.3 LTS
+**Unity Version:** 6.3 LTS
 
 **Platform Target:** Windows, MacOS & Linux
 
 Scenes Included:
 - MiniGame – A scene with...
-- XRSampleScene – A basic scene showcasing the XR Interaction Setup and XR Simulator. Has continuous locomotion, snap turns, teleporting, and grabbable interaction objects.
-- The full XR Interaction Toolkit Sample Scene can be found at "Assets/Samples/XR Interaction Toolkit/2.5.4/StarterAssets".
+- XRSampleScene – A basic scene showcasing the XR Origin (XR Rig) and XR Simulator. Has continuous locomotion, snap turns, teleporting, and grabbable interaction objects.
+- The full XR Interaction Toolkit Sample Scene (DemoScene) can be found at "Assets/Samples/XR Interaction Toolkit/3.3.2/Starter Assets".
 
 ## Getting Started
 To get this project up and running:
@@ -17,7 +17,7 @@ To get this project up and running:
 1. Clone the Repository
 
 ```css
-git clone https://github.com/drew-edgar/roll-a-ball_week3.git
+git clone https://github.com/mark-mcg/roll-a-ball_week3.git
 ```
 2. Open in Unity
 
